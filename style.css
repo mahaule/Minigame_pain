@@ -1,0 +1,85 @@
+:root {
+  --bg: #111;
+  --panel: #151515cc;
+  --accent: #e23a2b;
+  --text: #eee;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: Inter, system-ui, Segoe UI, Roboto, Arial;
+}
+
+body {
+  background: linear-gradient(180deg,#0b0b0b,#111);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text);
+}
+
+.wrap {
+  width: 960px;
+  max-width: 98vw;
+  padding: 18px;
+  border-radius: 12px;
+  background: var(--panel);
+  box-shadow: 0 10px 30px rgba(0,0,0,.6);
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+h1 {
+  font-size: 20px;
+  margin: 0;
+}
+
+.controls {
+  margin-left: auto;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+button {
+  background: #222;
+  border: 1px solid #333;
+  color: var(--text);
+  padding: 8px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+canvas {
+  background: linear-gradient(180deg,#7ad1a3,#63c07f);
+  display: block;
+  border-radius: 8px;
+  width: 100%;
+  height: 560px;
+  max-height: 70vh;
+  touch-action: none;
+}
+
+.hud {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.tag {
+  background: rgba(0,0,0,0.35);
+  padding: 8px 12px;
+  border-radius: 10px;
+}
+
+.small {
+  font-size: 13px;
+  color: #ddd;
+}

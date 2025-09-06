@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <title>Tomate vs PAIN Gaming — Mini Game</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>Tomate vs PAIN Gaming — Mini Game</h1>
+        <div class="small">
+          Arraste do tomate (círculo) e solte para arremessar.  
+          Acertar alvos (Xero → Roamer → Wizer → Titan → Kuri → CarioK) dá pontos.
+        </div>
+      </div>
+      <div class="controls">
+        <button id="resetBtn">Reset</button>
+        <button id="spawnBtn">+ Alvo</button>
+      </div>
+    </header>
+
+    <canvas id="game"></canvas>
+
+    <div class="hud">
+      <div class="tag">Pontos: <span id="score">0</span></div>
+      <div class="tag">Tomates: <span id="tomates">5</span></div>
+      <div class="tag">Alvos: <span id="targets">6</span></div>
+      <div style="margin-left:auto" class="small">
+        Dica: toque/arraste no tomate → solte para lançar.
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
